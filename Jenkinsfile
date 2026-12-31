@@ -22,7 +22,7 @@ pipeline {
                 branch 'main'
             }
             steps {
-                echo 'Ahello from jenkins'
+                echo 'Ahello frrom jenkins'
             }
         }
 
@@ -34,8 +34,10 @@ pipeline {
             }
             steps {
                 echo "Running feature branch checks for ${env.BRANCH_NAME}"
-                echo 'Add feature branch build and test commands here'
+                echo 'Running feature branch checks for ${env.BRANCH_NAME}'
             }
         }
     }
 }
+
+
