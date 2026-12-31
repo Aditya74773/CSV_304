@@ -34,7 +34,7 @@ pipeline {
             }
             steps {
                 echo "Running feature branch checks for ${env.BRANCH_NAME}"
-                echo 'Add feature branch build and test commands here'
+                echo 'sometjhinh"
             }
         }
     }
