@@ -22,7 +22,7 @@ pipeline {
                 branch 'main'
             }
             steps {
-                echo 'Ahello from jenkins'
+                echo 'Ahello frrom jenkins'
             }
         }
 
