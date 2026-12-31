@@ -34,7 +34,7 @@ pipeline {
             }
             steps {
                 echo "Running feature branch checks for ${env.BRANCH_NAME}"
-                echo 'sometjhinh"
+                echo 'Running feature branch checks for ${env.BRANCH_NAME}'
             }
         }
     }
